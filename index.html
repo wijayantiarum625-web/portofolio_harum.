@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harum Wijayanti | Pink Lily Garden</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Kumpulan ilustrasi bunga lily (dipakai ulang dengan <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="lily" viewBox="0 0 100 100">
+      <g style="fill:var(--c,#f6b8cb);stroke:var(--s,#e79ab3);stroke-width:1">
+        <ellipse cx="50" cy="26" rx="10" ry="24"/>
+        <ellipse cx="50" cy="26" rx="10" ry="24" transform="rotate(60 50 50)"/>
+        <ellipse cx="50" cy="26" rx="10" ry="24" transform="rotate(120 50 50)"/>
+        <ellipse cx="50" cy="26" rx="10" ry="24" transform="rotate(180 50 50)"/>
+        <ellipse cx="50" cy="26" rx="10" ry="24" transform="rotate(240 50 50)"/>
+        <ellipse cx="50" cy="26" rx="10" ry="24" transform="rotate(300 50 50)"/>
+      </g>
+      <g stroke="#c9788f" stroke-width="1.5" stroke-linecap="round">
+        <path d="M50 50 L50 34M50 50 L38 38M50 50 L62 38"/>
+      </g>
+      <circle cx="50" cy="50" r="5" fill="#fff4d6"/>
+      <circle cx="50" cy="34" r="2.5" fill="#e0a85c"/><circle cx="38" cy="38" r="2.5" fill="#e0a85c"/><circle cx="62" cy="38" r="2.5" fill="#e0a85c"/>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 60 30">
+      <path d="M0 15C15 0 45 0 60 15 45 30 15 30 0 15Z" fill="#a9bfa0"/>
+      <path d="M4 15H56" stroke="#8aa682" stroke-width="1.5"/>
+    </symbol>
+  </svg>
+
+  <!-- Kelopak berjatuhan (hanya CSS) -->
+  <div class="petals" aria-hidden="true">
+    <span style="--l:5%;--s:14px;--t:15s;--d:0s;--w:40px"></span>
+    <span style="--l:15%;--s:10px;--t:11s;--d:3s;--w:-30px"></span>
+    <span style="--l:27%;--s:18px;--t:19s;--d:6s;--w:60px"></span>
+    <span style="--l:38%;--s:12px;--t:13s;--d:1s;--w:-50px"></span>
+    <span style="--l:50%;--s:16px;--t:17s;--d:8s;--w:35px"></span>
+    <span style="--l:61%;--s:9px;--t:10s;--d:4s;--w:-25px"></span>
+    <span style="--l:72%;--s:15px;--t:16s;--d:2s;--w:55px"></span>
+    <span style="--l:83%;--s:11px;--t:12s;--d:7s;--w:-45px"></span>
+    <span style="--l:92%;--s:17px;--t:18s;--d:5s;--w:30px"></span>
+    <span style="--l:2%;--s:13px;--t:14s;--d:9s;--w:35px"></span>
+    <span style="--l:45%;--s:20px;--t:21s;--d:10s;--w:-65px"></span>
+    <span style="--l:78%;--s:8px;--t:9s;--d:12s;--w:25px"></span>
+  </div>
+
+  <header class="topbar">
+    <a href="#home" class="logo">Harum<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- A. HERO -->
+    <section id="home" class="hero">
+      <svg class="deco float d1" viewBox="0 0 100 100"><use href="#lily"/></svg>
+      <svg class="deco float d2" viewBox="0 0 100 100" style="--c:#fde3ea"><use href="#lily"/></svg>
+      <div class="photo-frame fade">
+        <img src="foto-harum-1.jpg" alt="Foto Harum Wijayanti">
+        <svg class="frame-lily" viewBox="0 0 100 100"><use href="#lily"/></svg>
+      </div>
+      <p class="welcome fade" style="--i:1">Welcome to My Little World</p>
+      <h1 class="fade" style="--i:2">Harum Wijayanti</h1>
+      <p class="tagline fade" style="--i:3">Siswi SMK Ma'arif 1 Nanggulan · Gamelab Indonesia<br>Belajar, berkreasi, dan tumbuh seperti bunga lily di taman.</p>
+      <div class="buttons fade" style="--i:4">
+        <a class="btn" href="#about">About Me</a>
+        <a class="btn" href="#skills">My Skills</a>
+        <a class="btn" href="#projects">My Projects</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </section>
+
+    <!-- B. ABOUT -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <div class="about-box">
+        <svg class="deco float d3" viewBox="0 0 100 100"><use href="#lily"/></svg>
+        <p>Halo! Saya Harum Wijayanti, siswi SMK Ma'arif 1 Nanggulan yang sedang menimba ilmu di Gamelab Indonesia. Saya senang belajar, mencoba hal-hal baru, dan mengembangkan kreativitas di bidang teknologi.</p>
+        <p>Lewat website portofolio ini, saya ingin memperkenalkan diri, menampilkan hasil karya, dan mendokumentasikan proses belajar serta perjalanan saya.</p>
+      </div>
+    </section>
+
+    <!-- C. SKILLS -->
+    <section id="skills" class="section">
+      <svg class="deco float d5" viewBox="0 0 100 100" aria-hidden="true" style="--c:#fde3ea"><use href="#lily"/></svg>
+      <h2>My Skills</h2>
+      <p class="sub">Keterampilan dasar yang sedang terus saya asah.</p>
+      <div class="skills">
+        <article class="skill"><h3>HTML</h3><div class="bar"><i style="--w:65%"></i></div><small>Dasar, terus berlatih</small></article>
+        <article class="skill"><h3>CSS</h3><div class="bar"><i style="--w:65%"></i></div><small>Dasar, terus berlatih</small></article>
+        <article class="skill"><h3>Web Design</h3><div class="bar"><i style="--w:50%"></i></div><small>Sedang belajar</small></article>
+        <article class="skill"><h3>Creativity</h3><div class="bar"><i style="--w:75%"></i></div><small>Suka berkreasi</small></article>
+        <article class="skill"><h3>Problem Solving</h3><div class="bar"><i style="--w:55%"></i></div><small>Sedang belajar</small></article>
+      </div>
+    </section>
+
+    <!-- D. PROJECTS -->
+    <section id="projects" class="section">
+      <svg class="deco float d6" viewBox="0 0 100 100" aria-hidden="true"><use href="#lily"/></svg>
+      <h2>My Mini Projects</h2>
+      <p class="sub">Enam proyek sederhana hasil belajar dan kreativitas saya.</p>
+
+      <!-- 1 -->
+      <article class="project" id="p1">
+        <h3><span>01</span> My Profile Card</h3>
+        <div class="profile-card">
+          <img src="foto-harum-2.jpg" alt="Foto Harum">
+          <div>
+            <h4>Harum Wijayanti</h4>
+            <p class="role">Siswi SMK · Gamelab Indonesia</p>
+            <p>Pelajar yang suka belajar teknologi dan membuat hal-hal cantik.</p>
+            <ul>
+              <li>🏫 SMK Ma'arif 1 Nanggulan</li>
+              <li>💻 Belajar HTML &amp; CSS</li>
+              <li>🧕 Kelas: XI</li>
+            </ul>
+          </div>
+          <svg class="deco float d4" viewBox="0 0 100 100"><use href="#lily"/></svg>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="project" id="p2">
+        <h3><span>02</span> Pink Lily Gallery</h3>
+        <div class="gallery">
+          <figure><svg viewBox="0 0 100 100" style="--c:#f6b8cb"><use href="#lily"/></svg><figcaption><b>Blush Lily</b>Merah muda lembut yang menenangkan.</figcaption></figure>
+          <figure><svg viewBox="0 0 100 100" style="--c:#fde3ea;--s:#e9b3c3"><use href="#lily"/></svg><figcaption><b>Cotton Lily</b>Pucat seperti kapas di pagi hari.</figcaption></figure>
+          <figure><svg viewBox="0 0 100 100" style="--c:#e8a0b5;--s:#c9788f"><use href="#lily"/></svg><figcaption><b>Rose Lily</b>Warna dusty rose yang anggun.</figcaption></figure>
+          <figure><svg viewBox="0 0 100 100" style="--c:#fff;--s:#e6c9d2"><use href="#lily"/></svg><figcaption><b>Snow Lily</b>Putih bersih, sederhana dan elegan.</figcaption></figure>
+          <figure><svg viewBox="0 0 100 100" style="--c:#f9cfd9;--s:#d98aa3"><use href="#lily"/></svg><figcaption><b>Peach Lily</b>Hangat seperti senja yang manis.</figcaption></figure>
+          <figure><svg viewBox="0 0 100 100" style="--c:#d9b6c8;--s:#b98aa6"><use href="#lily"/></svg><figcaption><b>Dream Lily</b>Keunguan seperti di dalam mimpi.</figcaption></figure>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="project" id="p3">
+        <h3><span>03</span> My Learning Journey</h3>
+        <div class="diary">
+          <div class="page">
+            <h4>HTML Basics 🌷</h4>
+            <p>Mempelajari struktur dasar HTML untuk membuat halaman website.</p>
+          </div>
+          <div class="page">
+            <h4>CSS Styling 🎨</h4>
+            <p>Mengenal cara mengatur warna, font, layout, dan tampilan website.</p>
+          </div>
+          <div class="page">
+            <h4>My First Website 💌</h4>
+            <p> Mencoba menggabungkan HTML dan CSS menjadi sebuah website sederhana.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="project" id="p4">
+        <h3><span>04</span> My Daily Schedule</h3>
+        <div class="schedule">
+          <div><b>06.00</b><span>🌅 Bangun &amp; merapikan diri</span></div>
+          <div><b>06.30</b><span>🚌 Berangkat ke sekolah</span></div>
+          <div><b>07.00</b><span>📚 Belajar di sekolah</span></div>
+          <div><b>13.00</b><span>🍙 Makan siang &amp; istirahat</span></div>
+          <div><b>14.00</b><span>💻 Belajar Gamelab Indonesia</span></div>
+          <div><b>17.00</b><span>🛁 Pulang &amp; bersih-bersih</span></div>
+          <div><b>19.00</b><span>🌸 Mengulang materi &amp; Main game sebentar</span></div>
+          <div><b>21.30</b><span>🌙 Tidur nyenyak</span></div>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="project" id="p5">
+        <h3><span>05</span> My Favorite Things</h3>
+        <div class="favorites">
+          <div><span>🎀</span><h4>Warna</h4><p>Soft pink &amp; putih</p></div>
+          <div><span>🌷</span><h4>Bunga</h4><p>Lily cantik dan indah</p></div>
+          <div><span>🎵</span><h4>Musik</h4><p>Lagu santai dan menenangkan</p></div>
+          <div><span>💻</span><h4>Hobi</h4><p>Ngegame</p></div>
+          <div><span>🍵</span><h4>Suasana</h4><p>malam hujan yang tenang</p></div>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="project" id="p6">
+        <h3><span>06</span> Little Lily Quotes</h3>
+        <div class="quotes">
+          <blockquote>Mekar dengan caramu sendiri, tidak perlu terburu-buru.</blockquote>
+          <blockquote>Setiap langkah kecil tetap membawamu maju.</blockquote>
+          <blockquote>Belajar itu seperti menanam bunga: sabar, rutin, dan penuh cinta.</blockquote>
+          <blockquote>Kesalahan adalah kelopak yang membuat kita tumbuh lebih indah.</blockquote>
+          <blockquote>Jadilah lembut, tapi tetap kuat.</blockquote>
+          <blockquote>Hari ini boleh lelah, besok kita mekar lagi.</blockquote>
+        </div>
+      </article>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <svg class="deco float d1" viewBox="0 0 100 100"><use href="#lily"/></svg>
+      <h2>Contact</h2>
+      <h3 class="contact-name">Harum Wijayanti</h3>
+      <p>Terima kasih sudah mampir ke taman kecilku. Sampai jumpa di karya-karya berikutnya! 🌸</p>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:Wijayantiarum625@gmail.com"><em>Wijayantiarum625@gmail.com</em></a></li>
+        <li>Instagram: <a href="https://www.instagram.com/humyln_/" target="_blank" rel="noopener noreferrer"><em>@humyln_</em></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© Harum Wijayanti · Pink Lily Garden</footer>
+</body>
+</html>
